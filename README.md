@@ -1,5 +1,7 @@
 # grant-store
 
+> **Archived on 2026-12-09.** This code moved into [llm-bridge-server](https://github.com/kayushkin/llm-bridge-server) on 2026-12-02 and lives at [`internal/access/grants`](https://github.com/kayushkin/llm-bridge-server/tree/main/internal/access/grants). Make changes there; this repository is read-only.
+
 `127.0.0.1:8315`. The registry of *grants* — which principal (a human or a
 group from principal-store) may use which tool or skill, run as which agent,
 and start sessions on which harness instance or machine.
